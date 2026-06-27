@@ -1,0 +1,12 @@
+      {
+        "app_name": "myapp",
+        "server":{
+          "port":8080,
+          "shutdown_timeout_sec": 10
+        },
+        "services": [
+          {"name": "UserService", "delay_ms": 800},
+          {"name": "OrderService", "delay_ms": 1200},
+          {"name": "NotificationService", "delay_ms": 500}
+        ]
+     }

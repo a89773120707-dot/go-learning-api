@@ -1,0 +1,21 @@
+# Go binaries
+*.exe
+*.exe~
+*.out
+*.test
+
+# Go cache
+.gocache/
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.bak
+tempCodeRunnerFile.go
